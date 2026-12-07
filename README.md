@@ -1,2 +1,3 @@
 # Loader_Neverwin
-cheats
+Loader of the cheat 
+NEVERLOSE or NEVERWIN.
