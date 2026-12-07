@@ -1,3 +1,2 @@
 # Loader_Neverwin
-Loader of the cheat 
-NEVERLOSE or NEVERWIN.
+Neverlose/Neverwin cheat loader for CS2 & CS:GO)
